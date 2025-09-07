@@ -1,0 +1,309 @@
+/* Navbar.css */
+.navbar {
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+}
+.location-container{
+float: auto;
+}
+
+
+
+
+/* Top navigation styles */
+.top-nav {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  background-color: #f8f9fa;
+  padding: 4px 20px;
+  font-size: 1rem;
+}
+
+.top-nav-left a, 
+.top-nav-right a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.top-nav-left a:hover, 
+.top-nav-right a:hover {
+  color: #4CAF50;
+}
+
+/* Main navigation styles */
+.main-nav {
+  width: 1350px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 28px;
+  background-color: white;
+}
+
+.nav-brand {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 12px;
+  position: relative;
+  
+}
+
+
+.top-nav-section{
+  width: 40%;
+  display: flex;
+
+  align-items: center;
+  justify-content: flex-end;
+  /* font-weight: bold; */
+  /* font-size: 20px; */
+}
+/* .car-logo {
+  margin-right: 10px;
+  color: #57B894;
+} */
+
+.nav-search {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  max-width: 500px;
+  margin: 0 20px;
+}
+
+.nav-search input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.nav-search button {
+  padding: 10px 15px;
+  background-color: #4CAF50;
+
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.contact-btn {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.contact-btn:hover {
+  background-color: #3E8E41;
+}
+
+/* Mobile menu button (hidden on desktop) */
+.mobile-menu-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30px;
+  height: 25px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.mobile-menu-btn span {
+  width: 100%;
+  height: 3px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+/* Mobile menu (hidden by default) */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background-color: white;
+  padding: 10px 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu.open {
+  display: flex;
+}
+
+.mobile-menu a {
+  padding: 10px 0;
+  text-decoration: none;
+  color: #333;
+  border-bottom: 1px solid #eee;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .top-nav-right {
+    display: none;
+  }
+  
+  .nav-search {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-nav {
+    display: none;
+  }
+  
+  .nav-search {
+    display: none;
+  }
+  
+  .contact-btn {
+    display: none;
+  }
+  
+  .mobile-menu-btn {
+    display: flex;
+  }
+  
+  .mobile-menu.open {
+    display: flex;
+  }
+}
+
+/* Auth Modal Styles */
+.auth-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.auth-modal-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  background-color: white;
+  overflow: auto;
+  animation: scaleIn 0.3s ease-in-out;
+}
+
+.auth-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 10;
+  padding: 8px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s;
+}
+
+.auth-modal-close:hover {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.auth-modal-close svg {
+  width: 24px;
+  height: 24px;
+  color: #333;
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Responsive adjustments for the auth modal */
+@media (min-width: 768px) {
+  .auth-modal-container {
+    width: 90%;
+    height: 90%;
+    max-width: 1000px;
+    max-height: 600px;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+}
+
+/* Typewriter effect styles */
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 10px;
+  font-style: italic;
+  color: #555;
+}
+
+.tagline {
+
+  position: absolute;
+  /* bottom: 45px; */
+  left: -80px; 
+   width: 100%;
+  font-size: 12px;
+  color: #070707;
+  font-weight: normal;
+  text-align: center;
+}
+
+.typewriter-text {
+  border-right: 2px solid #4CAF50;
+  animation: blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent; }
+  50% { border-color: #4CAF50; }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .text {
+    display: none; /* Hide on mobile if needed, or adjust as necessary */
+  }
+}
+

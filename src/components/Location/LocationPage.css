@@ -1,0 +1,146 @@
+/* LocationSelector.css */
+.location-selector {
+  position: relative;
+  margin-right: 15px;
+}
+
+.location-trigger {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  white-space: nowrap;
+  min-width: 160px;
+}
+
+.location-trigger:hover {
+  background-color: #e9ecef;
+}
+
+.location-trigger svg:first-child {
+  margin-right: 8px;
+  color: #6c757d;
+}
+
+.location-trigger span {
+  margin: 0 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 120px;
+}
+
+.location-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 320px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  margin-top: 8px;
+  padding: 16px;
+}
+
+.location-search {
+  display: flex;
+  align-items: center;
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+}
+
+.location-search svg {
+  margin-right: 10px;
+  color: #6c757d;
+}
+
+.location-search input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  outline: none;
+}
+
+.location-list h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #6c757d;
+  font-weight: 600;
+}
+
+.location-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.location-item:hover {
+  background-color: #f8f9fa;
+}
+
+.location-icon {
+  margin-right: 12px;
+  color: #6c757d;
+}
+
+.location-info {
+  flex: 1;
+}
+
+.location-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.location-area {
+  font-size: 12px;
+  color: #6c757d;
+  margin-top: 2px;
+}
+
+.location-footer {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  margin-top: 16px;
+  border-top: 1px solid #e9ecef;
+  cursor: pointer;
+  color: #007bff;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.location-footer svg {
+  margin-right: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .location-trigger {
+    min-width: auto;
+    padding: 6px 10px;
+  }
+  
+  .location-trigger span {
+    max-width: 100px;
+    font-size: 12px;
+  }
+  
+  .location-dropdown {
+    width: 280px;
+    left: -50px;
+  }
+}

@@ -1,0 +1,285 @@
+.about-section {
+  padding: 80px 0;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  position: relative;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 2;
+}
+
+.about-header h2 {
+  font-size: 36px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+}
+
+.about-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: #4CAF50;
+}
+
+.about-header p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 25px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.learn-more-btn {
+  padding: 12px 30px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.learn-more-btn:hover {
+  background-color: #3e8e41;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Two-column layout for about content */
+.about-content {
+  display: flex;
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+  align-items: flex-start;
+  margin: 0 30px;
+}
+
+.about-main {
+  flex: 0 0 60%; /* 60% width */
+  box-sizing: border-box;
+}
+
+.about-sidebar {
+  flex: 0 0 calc(40% - 40px); /* 40% width minus gap */
+  background-color: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  align-self: stretch;
+  box-sizing: border-box;
+}
+
+/* Two rows of cards */
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.feature-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: visible;
+  z-index: 1;
+  box-sizing: border-box;
+  height: 100%; /* Ensure equal height */
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  z-index: 3;
+}
+
+.feature-number {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  width: 40px;
+  height: 40px;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  z-index: 4;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.feature-content {
+  position: relative;
+}
+
+.feature-content h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  position: relative;
+  padding-bottom: 10px;
+  padding-right: 40px; /* Space for the number */
+}
+
+.feature-content h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background-color: #4CAF50;
+}
+
+.feature-content p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* Sidebar styles */
+.about-sidebar h3 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.about-sidebar h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background-color: #4CAF50;
+}
+
+.about-sidebar p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 968px) {
+  .about-content {
+    flex-direction: column;
+  }
+  
+  .about-main, .about-sidebar {
+    flex: 0 0 100%;
+    width: 100%;
+  }
+  
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 60px 0;
+  }
+  
+  .about-header h2 {
+    font-size: 28px;
+  }
+  
+  .about-features {
+    gap: 40px;
+  }
+  
+  .feature-card {
+    padding: 25px 20px 20px 20px;
+  }
+  
+  .feature-number {
+    top: -20px;
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .feature-content h3 {
+    text-align: center;
+    padding-right: 0;
+    padding-top: 15px;
+  }
+  
+  .feature-content h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .about-header h2 {
+    font-size: 24px;
+  }
+  
+  .about-header p {
+    font-size: 16px;
+  }
+  
+  .feature-number {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+  
+  .about-sidebar {
+    padding: 20px;
+  }
+}
+
+/* Ensure all elements use border-box sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Add a clearfix to the about-content */
+.about-content::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Add min-height to feature cards to prevent content overflow */
+.feature-card {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-content {
+  flex: 1;
+}
