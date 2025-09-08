@@ -22,7 +22,7 @@ const ProductSection = () => {
   };
 
   return (
-    <section className="product-showcase">
+    <section className="product-showcase2">
 
         <div className="section-header">
           <h2>Products</h2>
